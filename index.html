@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Світ залізниць — Історія, потяги та технології</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      color: #1e2d3b;
+      background: #eef3f8;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 70px 20px;
+      text-align: center;
+      color: #ffffff;
+      background:
+        linear-gradient(rgba(13, 44, 71, 0.78), rgba(13, 44, 71, 0.85)),
+        url("https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=1400&q=80")
+        center/cover no-repeat;
+    }
+
+    header h1 {
+      margin: 0 0 12px;
+      font-size: 38px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 18px;
+      opacity: 0.92;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 10px;
+      text-align: center;
+      background: #0d2c47;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 4px 6px;
+      padding: 6px 14px;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+      border-radius: 6px;
+      transition: background 0.25s;
+    }
+
+    nav a:hover {
+      background: #1b5280;
+    }
+
+    main {
+      width: min(920px, 92%);
+      margin: 28px auto;
+    }
+
+    section {
+      margin-bottom: 24px;
+      padding: 25px;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(23, 50, 77, 0.08);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #0f5675;
+      border-bottom: 2px solid #e1ecf4;
+      padding-bottom: 8px;
+    }
+
+    section img {
+      display: block;
+      width: 100%;
+      max-height: 400px;
+      margin: 14px 0;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .fact {
+      margin-top: 16px;
+      padding: 15px 18px;
+      background: #e6f4f8;
+      border-left: 5px solid #157a9e;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    ul.types {
+      padding-left: 20px;
+    }
+
+    ul.types li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding: 26px 15px;
+      text-align: center;
+      color: #ffffff;
+      background: #0d2c47;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Світ залізниць</h1>
+    <p>Сталеві магістралі, локомотиви та сучасний залізничний транспорт</p>
+  </header>
+
+  <nav>
+    <a href="#about">Про залізницю</a>
+    <a href="#trains">Види потягів</a>
+    <a href="#station">Вокзал і колії</a>
+    <a href="#safety">Безпека</a>
+    <a href="#future">Майбутнє</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>Що таке залізниця?</h2>
+      <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=80"
+           alt="Залізничні колії серед природи">
+      <p>
+        Залізниця — це потужна транспортна система, призначена для перевезення
+        пасажирів і вантажів рейковими коліями. Вона є основою економіки будь-якої
+        країни, адже дозволяє швидко та надійно з’єднувати міста, промислові центри й порти.
+      </p>
+      <p>
+        Завдяки низькому опору кочення сталевих коліс по рейках залізничний транспорт
+        здатен перевозити величезні обсяги вантажів із меншими витратами енергії,
+        ніж автомобільний.
+      </p>
+    </section>
+
+    <section id="trains">
+      <h2>Якими бувають потяги?</h2>
+      <img src="https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&w=1000&q=80"
+           alt="Сучасний швидкісний потяг">
+      <p>
+        Залежно від призначення та типу тяги потяги поділяють на кілька основних категорій:
+      </p>
+      <ul class="types">
+        <li><strong>Пасажирські та швидкісні:</strong> забезпечують комфортні перевезення між містами та країнами на швидкості до 160–350 км/год.</li>
+        <li><strong>Приміські (електрички та дизель-потяги):</strong> курсують на невеликі відстані, зупиняючись на кожній станції та платформі.</li>
+        <li><strong>Вантажні:</strong> перевозять руду, вугілля, зерно, контейнери, будівельні матеріали та пальне.</li>
+      </ul>
+      <div class="fact">
+        <strong>Цікавий факт:</strong> один потужний вантажний електровоз або тепловоз може тягнути склад із 50–70 вагонів загальною вагою понад 5 000 тонн.
+      </div>
+    </section>
+
+    <section id="station">
+      <h2>Залізничний вокзал та інфраструктура</h2>
+      <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1000&q=80"
+           alt="Залізничний вокзал та платформи">
+      <p>
+        Станції та вокзали — це ключові вузли залізничної мережі. Тут здійснюється посадка
+        й висадка пасажирів, формування потягів, а також керування рухом за допомогою
+        світлофорів, стрілочних переводів і диспетчерської централізації.
+      </p>
+      <p>
+        Злагоджена робота машиністів, чергових по станції, колійників та диспетчерів
+        гарантує чіткий графік руху в будь-яку пору року та за будь-якої погоди.
+      </p>
+    </section>
+
+    <section id="safety">
+      <h2>Правила безпеки на залізниці</h2>
+      <img src="https://images.unsplash.com/photo-1505832018823-50331d70d237?auto=format&fit=crop&w=1000&q=80"
+           alt="Залізнична колія та семафор">
+      <p>
+        Залізниця є зоною підвищеної небезпеки, адже гальмівний шлях потяга може
+        становити від 600 метрів до 1 кілометра. Щоб уникнути нещасних випадків,
+        важливо дотримуватися простих правил:
+      </p>
+      <ul class="types">
+        <li>Переходити колії лише у спеціально обладнаних місцях (пішохідними мостами, тунелями або настилами).</li>
+        <li>Не заходити за обмежувальну лінію біля краю платформи до повної зупинки потяга.</li>
+        <li>Знімати навушники та не відволікатися на телефон поблизу залізничних шляхів.</li>
+      </ul>
+    </section>
+
+    <section id="future">
+      <h2>Залізниця майбутнього</h2>
+      <img src="https://images.unsplash.com/photo-1541427468627-a89a96e5ca1d?auto=format&fit=crop&w=1000&q=80"
+           alt="Швидкісний потяг у русі">
+      <p>
+        Сучасні залізниці активно переходять на екологічні технології: розширюється
+        електрифікація магістралей, впроваджуються потяги на водневих паливних елементах
+        та безпілотні системи керування рухом.
+      </p>
+      <p>
+        Магнітолевітаційні потяги (маглеви) вже здатні розганятися понад 500 км/год,
+        роблячи залізницю серйозним конкурентом авіації на середніх відстанях.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Навчальний вебпроєкт про залізничний транспорт</p>
+    <p>Автор: Ісаєв Максим • 2026</p>
+  </footer>
+</body>
+  </html>
+  
